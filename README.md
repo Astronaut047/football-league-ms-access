@@ -34,8 +34,6 @@
 * `tb_Standings` — ข้อมูลตารางคะแนน
 * `tb_Teams` — ข้อมูลทีมฟุตบอล (รวมถึงโลโก้ทีม)
 
-> **หมายเหตุ:** สามารถแนบรูปภาพหน้า Relationship Diagram ที่นี่ได้ด้วยคำสั่ง `![Relationship Diagram](path/to/relationship.png)`
-
 ### 2. คิวรี (Queries) — 11 คิวรี
 * `q01_StadiumCapacity` — คิวรีแสดงความจุของสนามฟุตบอล
 * `q02_PlayerRoster` — คิวรีแสดงรายชื่อนักเตะ
@@ -96,7 +94,7 @@
 ---
 
 ## วิธีการเปิดใช้งาน (How to Use)
-1. ดาวน์โหลดไฟล์ฐานข้อมูล `.accdb` จากโปรเจกต์นี้
+1. ดาวน์โหลดไฟล์ฐานข้อมูล * [ดาวน์โหลดไฟล์ football-league (.accdb) ผ่าน Google Drive](https://drive.google.com/file/d/1XgvUotO4BvDv0RfJ2mx5Y2UQZcZLzgwb/view?usp=sharing)
 2. เปิดไฟล์ด้วยโปรแกรม **Microsoft Access** (หากมีแถบสีเหลืองแจ้งเตือน Security Warning ด้านบน ให้คลิก **Enable Content** เพื่อให้ปุ่มคำสั่ง Macro/VBA ทำงานได้ปกติ)
 3. ระบบจะเปิดเข้าสู่หน้าฟอร์มหลัก **`index`** (หรือ `frm_Dashboard`) โดยอัตโนมัติ
 4. สามารถกดปุ่มเมนูเพื่อเปิดฟอร์มย่อย, ดูผลลัพธ์ของ Query, หรือสั่ง Print ตัว Report ต่างๆ ได้จากหน้า Form ทันที
